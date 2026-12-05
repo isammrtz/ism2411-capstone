@@ -1,0 +1,10 @@
+{
+  "raw_rows": 5000,
+  "exact_duplicates_removed": 40,
+  "clean_rows": 4960,
+  "missing_or_invalid_dates_retained": 50,
+  "unknown_regions": 128,
+  "missing_scores_excluded_from_score_analyses": 91,
+  "employee_sentinels_set_missing": 3,
+  "negative_profit_rows_retained": 516
+}
